@@ -7,7 +7,7 @@ Drop-in `SKILL.md` & MCP definitions for Claude Code, Cursor, Windsurf, and Anti
 - [Academic Conference CFP & Registration Monitor](./skills/academic-conference-cfp-monitor/SKILL.md) — MCP: `https://mcp.apify.com/?actors=trovevault/academic-conference-cfp-monitor`
 - [Ad Pixel Id Extractor](./skills/ad-pixel-id-extractor/SKILL.md) — MCP: `https://mcp.apify.com/?actors=trovevault/ad-pixel-id-extractor`
 - [AI Commerce Agent Readiness Auditor](./skills/ai-commerce-agent-readiness-auditor/SKILL.md) — MCP: `https://mcp.apify.com/?actors=trovevault/ai-commerce-agent-readiness-auditor`
-- [SERP Intent Extractor - Search Intent Classifier](./skills/ai-serp-intent-extractor---search-intent-classifier/SKILL.md) — MCP: `https://mcp.apify.com/?actors=trovevault/ai-serp-intent-extractor---search-intent-classifier`
+- [SERP Intent Extractor - Search Intent Classifier](./skills/ai-serp-intent-extractor-search-intent-classifier/SKILL.md) — MCP: `https://mcp.apify.com/?actors=trovevault/ai-serp-intent-extractor---search-intent-classifier`
 - [Airline Reliability & Complaint Benchmark](./skills/airline-reliability-complaint-benchmark/SKILL.md) — MCP: `https://mcp.apify.com/?actors=trovevault/airline-reliability-complaint-benchmark`
 - [Apify Store README Optimizer](./skills/apify-store-readme-optimizer/SKILL.md) — MCP: `https://mcp.apify.com/?actors=trovevault/apify-store-readme-optimizer`
 - [Apple Music & iTunes Top Charts by Country](./skills/apple-music-itunes-charts-by-country/SKILL.md) — MCP: `https://mcp.apify.com/?actors=trovevault/apple-music-itunes-charts-by-country`
@@ -26,7 +26,7 @@ Drop-in `SKILL.md` & MCP definitions for Claude Code, Cursor, Windsurf, and Anti
 - [Club World Cup Results & Tables](./skills/club-world-cup-results-tables/SKILL.md) — MCP: `https://mcp.apify.com/?actors=trovevault/club-world-cup-results-tables`
 - [Competitor Ads Scraper](./skills/competitor-ads-scraper/SKILL.md) — MCP: `https://mcp.apify.com/?actors=trovevault/competitor-ads-scraper`
 - [Competitor Battle Card Generator](./skills/competitor-battle-card-generator/SKILL.md) — MCP: `https://mcp.apify.com/?actors=trovevault/competitor-battle-card-generator`
-- [Competitor Intelligence Scraper – Funnel, Pricing & Conversion](./skills/competitor-intelligence-scraper---funnel-pricing-conversion/SKILL.md) — MCP: `https://mcp.apify.com/?actors=trovevault/competitor-intelligence-scraper---funnel-pricing-conversion`
+- [Competitor Intelligence Scraper – Funnel, Pricing & Conversion](./skills/competitor-intelligence-scraper-funnel-pricing-conversion/SKILL.md) — MCP: `https://mcp.apify.com/?actors=trovevault/competitor-intelligence-scraper---funnel-pricing-conversion`
 - [Conference Events Scout](./skills/conference-events-scout/SKILL.md) — MCP: `https://mcp.apify.com/?actors=trovevault/conference-events-scout`
 - [Conference League Results & Tables](./skills/conference-league-results-tables/SKILL.md) — MCP: `https://mcp.apify.com/?actors=trovevault/conference-league-results-tables`
 - [Continente Portugal Prices Scraper](./skills/continente-portugal-prices/SKILL.md) — MCP: `https://mcp.apify.com/?actors=trovevault/continente-portugal-prices`
